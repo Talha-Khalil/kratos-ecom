@@ -1,5 +1,16 @@
 # SpikeStore Backend — Setup & Running Guide
 
+## Default Credentials
+
+After seeding the database these accounts are ready to use:
+
+| Role | Email | Password |
+|---|---|---|
+| **Admin** | `admin@spikestore.com` | `Admin123!` |
+| **User** | `user@spikestore.com` | `User123!` |
+
+---
+
 ## Prerequisites
 
 - Node.js 20+
