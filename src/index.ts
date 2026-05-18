@@ -1,5 +1,7 @@
 import 'dotenv/config'
 import express from 'express'
+import swaggerUi from 'swagger-ui-express'
+import swaggerSpec from './docs/swagger'
 
 import authRoutes from './routes/auth'
 import productRoutes from './routes/products'
@@ -12,6 +14,7 @@ const app = express()
 app.use(express.json())
 
 app.get('/health', (_req, res) => res.json({ status: 'ok' }))
+app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
 
 app.use('/api/auth', authRoutes)
 app.use('/api/products', productRoutes)
