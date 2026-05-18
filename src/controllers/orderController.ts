@@ -24,7 +24,7 @@ export const checkout = async (req: Request, res: Response) => {
   }
 
   for (const item of cart) {
-    if (item.product.stock < item.quantity) {
+    if ((item.product.stock ?? 0) < item.quantity) {
       res.status(400).json({ error: `Insufficient stock for "${item.product.name}"` })
       return
     }
@@ -53,7 +53,7 @@ export const checkout = async (req: Request, res: Response) => {
       cart.map(item =>
         tx
           .update(products)
-          .set({ stock: item.product.stock - item.quantity, updatedAt: new Date() })
+          .set({ stock: (item.product.stock ?? 0) - item.quantity, updatedAt: new Date() })
           .where(eq(products.id, item.productId))
       )
     )
