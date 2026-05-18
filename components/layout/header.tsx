@@ -18,7 +18,7 @@ export function Header() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-[family-name:var(--font-syne)] font-extrabold text-xl tracking-tight text-foreground shrink-0 hover:text-primary transition-colors"
+          className="font-display font-extrabold text-xl tracking-tight text-foreground shrink-0 hover:text-primary transition-colors"
         >
           Spike<span className="text-primary">Store</span>
         </Link>

@@ -41,7 +41,7 @@ export default function OrdersPage() {
       <CartDrawer />
       <main className="flex-1 max-w-2xl mx-auto w-full px-4 py-10">
         <div className="animate-slide-up">
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground mb-8">
+          <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground mb-8">
             Order history
           </h1>
         </div>
@@ -55,7 +55,7 @@ export default function OrdersPage() {
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-muted mb-5">
               <Package className="h-9 w-9 text-muted-foreground/50" />
             </div>
-            <h2 className="font-[family-name:var(--font-syne)] font-bold text-xl text-foreground mb-2">
+            <h2 className="font-display font-bold text-xl text-foreground mb-2">
               No orders yet
             </h2>
             <p className="text-muted-foreground text-sm">
@@ -89,7 +89,7 @@ export default function OrdersPage() {
                   <span className={`text-[11px] px-2.5 py-1 rounded-full border font-semibold capitalize ${statusStyles[order.status]}`}>
                     {order.status}
                   </span>
-                  <span className="font-[family-name:var(--font-syne)] font-bold text-base tabular-nums text-foreground">
+                  <span className="font-display font-bold text-base tabular-nums text-foreground">
                     ${Number(order.total).toFixed(2)}
                   </span>
                   <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" />

@@ -64,10 +64,10 @@ export default async function ProductDetailPage({
           )}
 
           <div>
-            <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl lg:text-4xl tracking-tight text-foreground leading-tight">
+            <h1 className="font-extrabold text-3xl lg:text-4xl tracking-tight text-foreground leading-tight">
               {product.name}
             </h1>
-            <p className="font-[family-name:var(--font-syne)] font-bold text-4xl text-primary mt-3 tabular-nums">
+            <p className="font-display font-bold text-5xl lg:text-6xl text-primary mt-5 tabular-nums leading-none">
               ${Number(product.price).toFixed(2)}
             </p>
           </div>

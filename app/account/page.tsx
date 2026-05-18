@@ -27,7 +27,7 @@ export default function AccountPage() {
       <CartDrawer />
       <main className="flex-1 max-w-xl mx-auto w-full px-4 py-10">
         <div className="animate-slide-up">
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground mb-8">
+          <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground mb-8">
             Account
           </h1>
         </div>
@@ -40,7 +40,7 @@ export default function AccountPage() {
                 <UserIcon className="h-6 w-6 text-primary" />
               </div>
               <div>
-                <p className="font-[family-name:var(--font-syne)] font-bold text-lg text-foreground leading-tight">
+                <p className="font-display font-bold text-lg text-foreground leading-tight">
                   {user.name ?? 'Anonymous'}
                 </p>
                 <p className="text-sm text-muted-foreground">{user.email}</p>

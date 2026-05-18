@@ -46,9 +46,10 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
           <p className="font-semibold text-sm text-foreground line-clamp-2 leading-snug mb-2">
             {product.name}
           </p>
-          <div className="flex items-center justify-between">
-            <span className="font-[family-name:var(--font-syne)] font-bold text-base text-foreground">
-              ${Number(product.price).toFixed(2)}
+          <div className="flex items-baseline justify-between gap-2">
+            <span className="font-display font-bold text-lg text-foreground inline-flex items-baseline gap-px">
+              <span className="text-sm font-bold leading-none">$</span>
+              <span className="tabular-nums lining-nums">{Number(product.price).toFixed(2)}</span>
             </span>
             {inStock && product.stock !== null && product.stock <= 5 && (
               <Badge variant="destructive" className="text-[10px] py-0">

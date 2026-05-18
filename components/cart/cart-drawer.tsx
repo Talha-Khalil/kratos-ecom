@@ -23,7 +23,7 @@ export function CartDrawer() {
     <Sheet open={isOpen} onOpenChange={(o) => !o && closeDrawer()}>
       <SheetContent className="flex flex-col w-full sm:max-w-sm p-0">
         <SheetHeader className="px-5 pt-5 pb-3">
-          <SheetTitle className="font-[family-name:var(--font-syne)] font-bold text-lg flex items-center gap-2">
+          <SheetTitle className="font-display font-bold text-lg flex items-center gap-2">
             <ShoppingCart className="h-5 w-5" />
             Cart
             {items.length > 0 && (
@@ -62,7 +62,7 @@ export function CartDrawer() {
             <div className="px-5 pb-5 pt-3 space-y-3 border-t border-border/60 bg-muted/20">
               <div className="flex justify-between items-baseline">
                 <span className="text-sm text-muted-foreground">Subtotal</span>
-                <span className="font-[family-name:var(--font-syne)] font-bold text-xl text-foreground">
+                <span className="font-display font-bold text-xl text-foreground">
                   ${subtotal.toFixed(2)}
                 </span>
               </div>

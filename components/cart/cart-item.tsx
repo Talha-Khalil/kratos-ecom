@@ -58,7 +58,7 @@ export function CartItem({ item }: { item: CartItemType }) {
         >
           <X className="h-3.5 w-3.5" />
         </Button>
-        <p className="text-sm font-[family-name:var(--font-syne)] font-bold text-foreground tabular-nums">
+        <p className="text-base font-display font-bold text-foreground tabular-nums">
           ${(Number(item.product.price) * item.quantity).toFixed(2)}
         </p>
       </div>

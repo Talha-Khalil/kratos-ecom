@@ -12,7 +12,7 @@ export default function AdminUsersPage() {
   return (
     <div className="space-y-6">
       <div className="animate-slide-up">
-        <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-2xl tracking-tight text-white">
+        <h1 className="font-display font-extrabold text-2xl tracking-tight text-white">
           Users
         </h1>
         <p className="text-sm text-white/40 mt-1">{users.length} registered users</p>

@@ -37,7 +37,7 @@ export default function AdminOrdersPage() {
   return (
     <div className="space-y-6">
       <div className="animate-slide-up">
-        <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-2xl tracking-tight text-white">
+        <h1 className="font-display font-extrabold text-2xl tracking-tight text-white">
           Orders
         </h1>
         <p className="text-sm text-white/40 mt-1">{orders.length} total orders</p>
@@ -67,7 +67,7 @@ export default function AdminOrdersPage() {
                   <TableCell className="text-sm text-white/60">
                     {new Date(order.createdAt).toLocaleDateString()}
                   </TableCell>
-                  <TableCell className="font-[family-name:var(--font-syne)] font-bold text-white tabular-nums">
+                  <TableCell className="font-display font-bold text-white tabular-nums">
                     ${Number(order.total).toFixed(2)}
                   </TableCell>
                   <TableCell>

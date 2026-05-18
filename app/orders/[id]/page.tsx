@@ -52,7 +52,7 @@ export default function OrderDetailPage({ params }: { params: Promise<{ id: stri
             <ArrowLeft className="h-3.5 w-3.5 group-hover:-translate-x-0.5 transition-transform" />
             All orders
           </Link>
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground">
+          <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground">
             Order detail
           </h1>
         </div>
@@ -108,7 +108,7 @@ export default function OrderDetailPage({ params }: { params: Promise<{ id: stri
               <Separator />
               <div className="flex justify-between items-baseline">
                 <span className="font-semibold text-foreground">Total</span>
-                <span className="font-[family-name:var(--font-syne)] font-bold text-2xl text-foreground tabular-nums">
+                <span className="font-display font-bold text-2xl text-foreground tabular-nums">
                   ${Number(order.total).toFixed(2)}
                 </span>
               </div>

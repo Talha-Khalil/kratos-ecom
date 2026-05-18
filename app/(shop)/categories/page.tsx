@@ -9,7 +9,7 @@ export default async function CategoriesPage() {
   return (
     <div className="space-y-8">
       <div className="animate-slide-up">
-        <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground">
+        <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground">
           Categories
         </h1>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -35,7 +35,7 @@ export default async function CategoriesPage() {
                   />
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
-                    <span className="text-5xl font-[family-name:var(--font-syne)] font-extrabold text-primary/20 uppercase">
+                    <span className="text-5xl font-display font-extrabold text-primary/20 uppercase">
                       {cat.name.slice(0, 2)}
                     </span>
                   </div>
@@ -43,7 +43,7 @@ export default async function CategoriesPage() {
               </div>
               <div className="p-4 flex items-center justify-between">
                 <div>
-                  <p className="font-[family-name:var(--font-syne)] font-bold text-base text-foreground">
+                  <p className="font-display font-bold text-base text-foreground">
                     {cat.name}
                   </p>
                   {cat.description && (

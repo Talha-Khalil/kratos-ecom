@@ -95,7 +95,7 @@ export default function AdminProductsPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between animate-slide-up">
         <div>
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-2xl tracking-tight text-white">
+          <h1 className="font-display font-extrabold text-2xl tracking-tight text-white">
             Products
           </h1>
           <p className="text-sm text-white/40 mt-1">{products.length} products</p>
@@ -126,7 +126,7 @@ export default function AdminProductsPage() {
               {products.map((p) => (
                 <TableRow key={p.id} className="border-white/[0.06] hover:bg-white/[0.03]">
                   <TableCell className="font-medium text-sm text-white">{p.name}</TableCell>
-                  <TableCell className="font-[family-name:var(--font-syne)] font-bold text-white tabular-nums">
+                  <TableCell className="font-display font-bold text-white tabular-nums">
                     ${Number(p.price).toFixed(2)}
                   </TableCell>
                   <TableCell className="text-white/60 text-sm">{p.stock ?? '∞'}</TableCell>
@@ -161,7 +161,7 @@ export default function AdminProductsPage() {
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="font-[family-name:var(--font-syne)] font-bold">
+            <DialogTitle className="font-display font-bold">
               {editing ? 'Edit product' : 'New product'}
             </DialogTitle>
           </DialogHeader>

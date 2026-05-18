@@ -31,7 +31,7 @@ export default async function CategoryPage({
           <ArrowLeft className="h-3.5 w-3.5 group-hover:-translate-x-0.5 transition-transform" />
           All categories
         </Link>
-        <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground">
+        <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground">
           {category.name}
         </h1>
         <p className="text-muted-foreground mt-1 text-sm">

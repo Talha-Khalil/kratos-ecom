@@ -60,7 +60,7 @@ export default function LoginPage() {
           ))}
         </div>
         <div className="relative text-center">
-          <p className="font-[family-name:var(--font-syne)] font-extrabold text-5xl text-primary-foreground tracking-tight">
+          <p className="font-display font-extrabold text-5xl text-primary-foreground tracking-tight">
             Spike<span className="text-primary">Store</span>
           </p>
           <p className="text-primary-foreground/50 mt-2 text-sm">Premium products, sharp prices.</p>
@@ -71,7 +71,7 @@ export default function LoginPage() {
       <div className="flex-1 lg:max-w-md flex flex-col items-center justify-center px-8 py-12">
         <div className="w-full max-w-sm animate-slide-up">
           <div className="mb-8">
-            <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground">
+            <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground">
               Sign in
             </h1>
             <p className="text-muted-foreground text-sm mt-1">Welcome back to SpikeStore</p>

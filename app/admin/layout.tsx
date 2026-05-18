@@ -38,7 +38,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       <aside className="w-60 shrink-0 flex flex-col border-r border-white/[0.06]">
         {/* Logo */}
         <div className="h-14 flex items-center px-5 border-b border-white/[0.06]">
-          <p className="font-[family-name:var(--font-syne)] font-extrabold text-lg text-white tracking-tight">
+          <p className="font-display font-extrabold text-lg text-white tracking-tight">
             Spike<span className="text-primary">Store</span>
           </p>
           <span className="ml-2 text-[10px] font-semibold uppercase tracking-widest text-white/30 border border-white/10 rounded px-1.5 py-0.5">

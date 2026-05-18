@@ -78,7 +78,7 @@ export default function AdminCategoriesPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between animate-slide-up">
         <div>
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-2xl tracking-tight text-white">
+          <h1 className="font-display font-extrabold text-2xl tracking-tight text-white">
             Categories
           </h1>
           <p className="text-sm text-white/40 mt-1">{categories.length} categories</p>
@@ -140,7 +140,7 @@ export default function AdminCategoriesPage() {
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="font-[family-name:var(--font-syne)] font-bold">
+            <DialogTitle className="font-display font-bold">
               {editing ? 'Edit category' : 'New category'}
             </DialogTitle>
           </DialogHeader>

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t border-border/60 bg-background mt-auto">
       <div className="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-3 gap-8">
         <div>
-          <p className="font-[family-name:var(--font-syne)] font-bold text-lg tracking-tight text-foreground">
+          <p className="font-display font-bold text-lg tracking-tight text-foreground">
             SpikeStore
           </p>
           <p className="text-sm text-muted-foreground mt-2 leading-relaxed">

@@ -77,7 +77,7 @@ export default function CheckoutPage() {
       <CartDrawer />
       <main className="flex-1 max-w-4xl mx-auto w-full px-4 py-10">
         <div className="animate-slide-up">
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground mb-8">
+          <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground mb-8">
             Checkout
           </h1>
         </div>
@@ -90,7 +90,7 @@ export default function CheckoutPage() {
                 <div className="w-7 h-7 rounded-full bg-primary flex items-center justify-center shrink-0">
                   <MapPin className="h-3.5 w-3.5 text-primary-foreground" />
                 </div>
-                <h2 className="font-[family-name:var(--font-syne)] font-bold text-base text-foreground">
+                <h2 className="font-display font-bold text-base text-foreground">
                   Shipping address
                 </h2>
               </div>
@@ -116,7 +116,7 @@ export default function CheckoutPage() {
           {/* Summary */}
           <div className="lg:col-span-2 animate-slide-up stagger-2">
             <div className="rounded-2xl border border-border/60 bg-card p-5 space-y-4 sticky top-20">
-              <h2 className="font-[family-name:var(--font-syne)] font-bold text-base text-foreground">
+              <h2 className="font-display font-bold text-base text-foreground">
                 Order summary
               </h2>
               {items.length === 0 ? (
@@ -124,9 +124,9 @@ export default function CheckoutPage() {
               ) : (
                 <div className="space-y-2">
                   {items.map((item) => (
-                    <div key={item.id} className="flex justify-between text-sm text-muted-foreground">
-                      <span className="line-clamp-1 flex-1">{item.product.name} × {item.quantity}</span>
-                      <span className="shrink-0 ml-3 tabular-nums">
+                    <div key={item.id} className="flex justify-between items-baseline gap-3 text-sm">
+                      <span className="line-clamp-1 flex-1 text-muted-foreground">{item.product.name} × {item.quantity}</span>
+                      <span className="shrink-0 tabular-nums font-semibold text-foreground">
                         ${(Number(item.product.price) * item.quantity).toFixed(2)}
                       </span>
                     </div>
@@ -136,7 +136,7 @@ export default function CheckoutPage() {
               <Separator />
               <div className="flex justify-between items-baseline">
                 <span className="font-semibold text-foreground">Total</span>
-                <span className="font-[family-name:var(--font-syne)] font-bold text-2xl text-foreground tabular-nums">
+                <span className="font-display font-bold text-2xl text-foreground tabular-nums">
                   ${subtotal.toFixed(2)}
                 </span>
               </div>

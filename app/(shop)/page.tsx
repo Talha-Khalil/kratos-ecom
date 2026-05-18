@@ -19,7 +19,7 @@ export default async function HomePage({
       {/* Header row */}
       <div className="animate-slide-up">
         <div className="flex items-baseline justify-between mb-5">
-          <h1 className="font-[family-name:var(--font-syne)] font-extrabold text-3xl tracking-tight text-foreground">
+          <h1 className="font-display font-extrabold text-3xl tracking-tight text-foreground">
             Products
           </h1>
           <span className="text-sm text-muted-foreground tabular-nums">

@@ -14,7 +14,7 @@ export function StatsCard({ title, value, description, icon }: StatsCardProps) {
         </div>
       )}
       <p className="text-xs font-semibold uppercase tracking-widest text-white/40 mb-1">{title}</p>
-      <p className="font-[family-name:var(--font-syne)] font-extrabold text-3xl text-white tabular-nums">
+      <p className="font-display font-extrabold text-3xl text-white tabular-nums">
         {value}
       </p>
       {description && (
